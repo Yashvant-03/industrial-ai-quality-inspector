@@ -1,6 +1,6 @@
+streamlit
 torch
 torchvision
-gradio
 opencv-python-headless
 numpy
 scipy
